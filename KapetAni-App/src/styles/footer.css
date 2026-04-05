@@ -1,0 +1,125 @@
+.wrapper {
+  background: #f9f9f9;
+}
+
+.kf-footer {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 60px 40px;
+  display: grid;
+  grid-template-columns: 1.4fr 1fr 1fr 1fr;
+  gap: 48px;
+  box-sizing: border-box;
+}
+
+.kf-logo {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 18px;
+}
+
+.kf-logo-text {
+  font-size: 1.7rem;
+  font-weight: 700;
+  color: rgb(151, 80, 48);
+  letter-spacing: -0.02em;
+  font-style: italic;
+  font-family: Georgia, serif;
+}
+
+.kf-desc {
+  font-size: 0.875rem;
+  color: rgb(151, 80, 48);
+  line-height: 1.75;
+  margin-bottom: 20px;
+}
+
+.kf-contact {
+  margin-bottom: 24px;
+}
+
+.kf-contact p {
+  font-size: 0.82rem;
+  color: rgb(151, 80, 48);
+  line-height: 1.9;
+}
+
+.kf-socials {
+  display: flex;
+  gap: 10px;
+}
+
+.kf-social-btn {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  border: 1.5px solid #b08d57;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  transition:
+    border-color 0.2s,
+    background 0.2s;
+  background: transparent;
+}
+
+.kf-social-btn:hover {
+  border-color: #888;
+  background: #e8e8e8;
+}
+
+.kf-col {
+  padding-top: 4px;
+}
+
+.kf-col-title {
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  color: rgb(151, 80, 48);
+  text-transform: uppercase;
+  font-family: "Arial", sans-serif;
+  margin-bottom: 16px;
+  padding-bottom: 12px;
+  border-bottom: 2px solid #ccc;
+  display: inline-block;
+}
+
+.kf-links {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.kf-links li {
+  margin-bottom: 11px;
+}
+
+.kf-links a {
+  font-size: 0.875rem;
+  color: rgb(151, 80, 48);
+  text-decoration: none;
+  font-family: "Arial", sans-serif;
+  transition: color 0.2s;
+}
+
+.kf-links a:hover {
+  color: #111;
+}
+
+/* ── Responsive ── */
+@media (max-width: 900px) {
+  .kf-footer {
+    grid-template-columns: 1fr 1fr;
+    gap: 36px;
+  }
+}
+
+@media (max-width: 560px) {
+  .kf-footer {
+    grid-template-columns: 1fr;
+    padding: 40px 20px;
+  }
+}
